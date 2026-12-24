@@ -11,7 +11,7 @@
 		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-CEDICT.db",
 		"versionNumber": "2026-09-27",
 		"userVersion": 4,
-		"checksum": "00d7c885c1b0da61ba9eb3542e15c04f85dbcc4aab0e51a7c2e95213e10c76e2"
+		"checksum": "1df2031039e8893477230e49a5ceb34d43f9423a24fb05c14acf27c37c3c24c2"
 	},
 	{
 		"sourceName": "Cantonese Plus",
@@ -102,7 +102,7 @@
 		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-Unihan.db",
 		"versionNumber": "2026-09-27",
 		"userVersion": 4,
-		"checksum": "e1b46c3cb454503820a63022a18d0e7b388c4c91840c8455387b50222be23df6"
+		"checksum": "a443f16968e6c4e10ecb98868c3bb3fe7cf645544c64d0d79357dfcaa00aff5e"
 	},
 	{
 		"sourceName": "Wikipedia—YUE-EN",
@@ -151,13 +151,13 @@
 		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-words_hk.db",
 		"versionNumber": "2026-09-27",
 		"userVersion": 4,
-		"checksum": "cf2139e9fa0053032f83addca8d7ce36bb86861970b9ccf262bc246171349db0"
+		"checksum": "6e8b51843663c3739021f9fe3a4050e7a4cec35cd839a27574a04a5e15d2373e"
 	},
 	{
 		"sourceName": "兩岸三地生活差異詞語彙編—Two Shores Three Places",
 		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-Two_Shores_Three_Places.db",
 		"versionNumber": "2026-09-27",
 		"userVersion": 4,
-		"checksum": "c8295f63b175897271782704c4021543a958a9b5498c37a5c009562ad0aa4fb9"
+		"checksum": "e69a551ff265db0deaa6e6e6069d54451eca08bc8048e201beb6947652bcfa4d"
 	}
 ]
