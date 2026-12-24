@@ -474,13 +474,14 @@ def unfold_jyutping_regex(jyutping: str) -> tuple[bool, list[str]]:
 
     res = []
     possibilities = []
-    if jyutping.find("(") != -1 and jyutping.find(")") != -1:
+    open_paren_idx = jyutping.find("(")
+    close_paren_idx = jyutping.find(")")
+    if open_paren_idx != -1 and close_paren_idx != -1 and open_paren_idx < close_paren_idx:
         # If there is a parenthesis, then all of the options must be checked
         start_idx = jyutping.find("(") + 1
-        end_idx = jyutping.find(")")
         or_idx = jyutping.find("|")
 
-        while or_idx != -1 and start_idx < or_idx and or_idx < end_idx:
+        while or_idx != -1 and start_idx < or_idx and or_idx < close_paren_idx:
             possibilities.append(
                 jyutping[: jyutping.find("(")]
                 + jyutping[start_idx:or_idx]
@@ -491,8 +492,8 @@ def unfold_jyutping_regex(jyutping: str) -> tuple[bool, list[str]]:
 
         possibilities.append(
             jyutping[: jyutping.find("(")]
-            + jyutping[start_idx:end_idx]
-            + jyutping[end_idx + 1 :]
+            + jyutping[start_idx:close_paren_idx]
+            + jyutping[close_paren_idx + 1 :]
         )
     else:
         possibilities.append(jyutping)
