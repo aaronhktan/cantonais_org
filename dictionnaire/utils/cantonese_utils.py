@@ -474,13 +474,14 @@ def unfold_jyutping_regex(jyutping: str) -> tuple[bool, list[str]]:
 
     res = []
     possibilities = []
-    if jyutping.find("(") != -1 and jyutping.find(")") != -1:
+    open_paren_idx = jyutping.find("(")
+    close_paren_idx = jyutping.find(")")
+    if open_paren_idx != -1 and close_paren_idx != -1 and open_paren_idx < close_paren_idx:
         # If there is a parenthesis, then all of the options must be checked
         start_idx = jyutping.find("(") + 1
-        end_idx = jyutping.find(")")
         or_idx = jyutping.find("|")
 
-        while or_idx != -1 and start_idx < or_idx and or_idx < end_idx:
+        while or_idx != -1 and start_idx < or_idx and or_idx < close_paren_idx:
             possibilities.append(
                 jyutping[: jyutping.find("(")]
                 + jyutping[start_idx:or_idx]
@@ -491,8 +492,8 @@ def unfold_jyutping_regex(jyutping: str) -> tuple[bool, list[str]]:
 
         possibilities.append(
             jyutping[: jyutping.find("(")]
-            + jyutping[start_idx:end_idx]
-            + jyutping[end_idx + 1 :]
+            + jyutping[start_idx:close_paren_idx]
+            + jyutping[close_paren_idx + 1 :]
         )
     else:
         possibilities.append(jyutping)
@@ -822,7 +823,7 @@ def jyutping_autocorrect(jyutping: str) -> str:
     while idx != -1:
         match idx:
             case 0:
-                result = "juk" + result[3:]
+                result = "(j)uk" + result[3:]
             case _:
                 initial_idx = idx - 1
                 if idx >= 2 and result[initial_idx] == ")":
@@ -831,7 +832,7 @@ def jyutping_autocorrect(jyutping: str) -> str:
                 if result[initial_idx] in close_front_cluster:
                     result = result[:idx] + "yu k" + result[idx + 3 :]
                 else:
-                    result = result[:idx] + "juk" + result[idx + 3 :]
+                    result = result[:idx] + "(j)uk" + result[idx + 3 :]
         idx = result.find("yuk", idx + 1)
 
     # 9. Check if the user intends to write an [-yn g-] or [jʊŋ] cluster
@@ -917,6 +918,8 @@ def jyutping_autocorrect(jyutping: str) -> str:
     result = result.replace("ui", "(eo|u)i")
     result = result.replace("un", "(y!u|a|eo)n")
     result = result.replace("ut", "(a|y!u)t")
+    result = result.replace("uk", "(a|u)k")
+    result = result.replace("up", "(a|u)p")
 
     result = result.replace("o ", "(ou!) ")
     result = result.replace("o'", "(ou!)'")
