@@ -1,0 +1,163 @@
+[
+	{
+		"sourceName": "CC-CANTO",
+		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-CCCANTO.db",
+		"versionNumber": "2026-09-27",
+		"userVersion": 4,
+		"checksum": "9a1b2b8e1b250e2d10a67336d645ceae8ca62df6a8a6cea0747ef16d9a2a4e92"
+	},
+	{
+		"sourceName": "CC-CEDICT",
+		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-CEDICT.db",
+		"versionNumber": "2026-09-27",
+		"userVersion": 4,
+		"checksum": "00d7c885c1b0da61ba9eb3542e15c04f85dbcc4aab0e51a7c2e95213e10c76e2"
+	},
+	{
+		"sourceName": "Cantonese Plus",
+		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-Cantonese-Plus.db",
+		"versionNumber": "2026-09-27",
+		"userVersion": 4,
+		"checksum": "562d3c29367c18dd11a8f623741a2f013dc55333ee920f0d4ec063e3679afa58"
+	},
+	{
+		"sourceName": "CFDICT",
+		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-CFDICT.db",
+		"versionNumber": "2026-09-27",
+		"userVersion": 4,
+		"checksum": "4e291b169d2fe1ee91d2988eb1531b9d1322f62bf18d06997029d71bc689eaf9"
+	},
+	{
+		"sourceName": "CFDICT-2016",
+		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-CFDICT-2016.db",
+		"versionNumber": "2026-09-27",
+		"userVersion": 4,
+		"checksum": "bad0b12ca03d01b722da9c5f9f1e67c2d9638c1111ee92d79dad2c95b6e77a8b"
+	},
+	{
+		"sourceName": "Cross-Straits Language Database",
+		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-Cross_Straits.db",
+		"versionNumber": "2026-09-27",
+		"userVersion": 4,
+		"checksum": "cce8c56ae2e166cdbc20ebcf053499c19d5fc12b627edca1e54326e6f1367829"
+	},
+	{
+		"sourceName": "HanDeDict",
+		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-HanDeDict.db",
+		"versionNumber": "2026-09-27",
+		"userVersion": 4,
+		"checksum": "8391d5cf1347d115e0ad869816e6ef337bd6407539035b09d0aa76f4e82e591e"
+	},
+	{
+		"sourceName": "HSK3.0",
+		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-HSK3.db",
+		"versionNumber": "2026-09-27",
+		"userVersion": 4,
+		"checksum": "9ebe42477c2f209267ff01fbe74e77009f9936f30304e9e75cc4fcef31aee3d1"
+	},
+	{
+		"sourceName": "Kaifangcidian",
+		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-Kaifangcidian.db",
+		"versionNumber": "2026-09-27",
+		"userVersion": 4,
+		"checksum": "7c37ad59b8267ff2da14de5e2bcf7131fd4b9ded0e2b594964687b5ed87198da"
+	},
+	{
+		"sourceName": "Ministry of Education Dictionary (MoEDict)",
+		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-MoEDict.db",
+		"versionNumber": "2026-09-27",
+		"userVersion": 4,
+		"checksum": "59b827be548060a9026f2b3e9ed989905e266d2dfb918400461714656d59b7ad"
+	},
+	{
+		"sourceName": "Tatoeba—Cantonese-English",
+		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-Tatoeba-Cantonese-English.db",
+		"versionNumber": "2026-09-27",
+		"userVersion": 4,
+		"checksum": "10f81695f180f33f112865726407bef3ee2354576d8af3dd07e83f6f123d9ea7"
+	},
+	{
+		"sourceName": "Tatoeba—cantonais-français",
+		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-Tatoeba-cantonais-francais.db",
+		"versionNumber": "2026-09-27",
+		"userVersion": 4,
+		"checksum": "a917512401b411e63402783bd97c615a20bd542cb98467fd40de04f03f0cf727"
+	},
+	{
+		"sourceName": "Tatoeba—Mandarin-English",
+		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-Tatoeba-Mandarin-English.db",
+		"versionNumber": "2026-09-27",
+		"userVersion": 4,
+		"checksum": "0b5e8d24fa2b2dadf4e573fc65b8080efccee340a3334d097fe789f508f83d34"
+	},
+	{
+		"sourceName": "Tatoeba—mandarin-français",
+		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-Tatoeba-mandarin-francais.db",
+		"versionNumber": "2026-09-27",
+		"userVersion": 4,
+		"checksum": "e3f2aabe731e4a664882c60f99c41f780f0b3b76ac24aabfe1bd545927b01192"
+	},
+	{
+		"sourceName": "Unihan",
+		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-Unihan.db",
+		"versionNumber": "2026-09-27",
+		"userVersion": 4,
+		"checksum": "e1b46c3cb454503820a63022a18d0e7b388c4c91840c8455387b50222be23df6"
+	},
+	{
+		"sourceName": "Wikipedia—YUE-EN",
+		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-Wikipedia-Cantonese-English.db",
+		"versionNumber": "2026-09-27",
+		"userVersion": 4,
+		"checksum": "fef91d4865a7cef2b1be680c292d0245c30742b80d35d8ec2d8a8697b7bdfe95"
+	},
+	{
+		"sourceName": "Wikipedia—YUE-FR",
+		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-Wikipedia-cantonais-francais.db",
+		"versionNumber": "2026-09-27",
+		"userVersion": 4,
+		"checksum": "6b521234c42e238a274450ce01dd99c689253aec4fd216bb0f22ecb3c79d5887"
+	},
+	{
+		"sourceName": "Wikipedia—ZH-EN",
+		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-Wikipedia-Chinese-English.db",
+		"versionNumber": "2026-09-27",
+		"userVersion": 4,
+		"checksum": "166c3a7edccbab1eee3a58ac7767fdd159eb5f0321a722c9d59df24ca77c95e8"
+	},
+	{
+		"sourceName": "Wikipedia—ZH-FR",
+		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-Wikipedia-chinois-francais.db",
+		"versionNumber": "2026-09-27",
+		"userVersion": 4,
+		"checksum": "df35837871a4937bb08b20c7b5864ef8bfe403fc27299cc195b93da8158fdcca"
+	},
+	{
+		"sourceName": "Wiktionary",
+		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-Wiktionary.db",
+		"versionNumber": "2026-09-27",
+		"userVersion": 4,
+		"checksum": "8201733256200f9c657a894fcfeea2d7a5a7dede214fe01a8a179eb75a289bd0"
+	},
+	{
+		"sourceName": "廣州話正音字典",
+		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-GwongZauZingJam.db",
+		"versionNumber": "2026-09-27",
+		"userVersion": 4,
+		"checksum": "ffe384e2bf96ccba1eead8ba5e6e13ef4b51543b8a9c3f93aa7097ca11d7e46f"
+	},
+	{
+		"sourceName": "粵典–words.hk",
+		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-words_hk.db",
+		"versionNumber": "2026-09-27",
+		"userVersion": 4,
+		"checksum": "cf2139e9fa0053032f83addca8d7ce36bb86861970b9ccf262bc246171349db0"
+	},
+	{
+		"sourceName": "兩岸三地生活差異詞語彙編—Two Shores Three Places",
+		"updateLink": "https://github.com/aaronhktan/jyut-dict/releases/download/v5.26.1218-release/Jyut-Dictionary_Addon-Two_Shores_Three_Places.db",
+		"versionNumber": "2026-09-27",
+		"userVersion": 4,
+		"checksum": "c8295f63b175897271782704c4021543a958a9b5498c37a5c009562ad0aa4fb9"
+	}
+]
